@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java -version)",
+      "Bash(mvn -version)",
+      "Bash(docker --version)",
+      "Bash(brew --version)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(docker compose *)"
+    ]
+  }
+}
