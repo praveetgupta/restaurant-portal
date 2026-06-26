@@ -7,7 +7,7 @@ import jakarta.validation.constraints.NotNull;
 import java.math.BigDecimal;
 
 public record CreateMenuItemRequest(
-        @NotNull Long categoryId,
+        Long categoryId,
         @NotBlank String name,
         String description,
         @NotNull @DecimalMin("0.01") BigDecimal price,
